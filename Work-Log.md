@@ -1,14 +1,14 @@
-## Week 1 - 19th September 
+## Week 1 - 19th September   
 
-Monday     -
-Tuesday    -
-Wednesday  - 3 hours - Project Bidding
-Thursday   -
-Friday     -
-Saturday   -
-Sunday     -
+Monday     -     
+Tuesday    -     
+Wednesday  - 3 hours - Project Bidding   
+Thursday   -    
+Friday     -   
+Saturday   -   
+Sunday     -   
 
-## Week 2 - 26th September 
+## Week 2 - 26th September   
 
 ## Week 3 - 3rd October 
 
