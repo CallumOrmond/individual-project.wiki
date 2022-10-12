@@ -32,7 +32,7 @@ Sunday     -
 
 Monday     - (3 Hr) GitHub Wiki, Reading Documentation, Semester 1 Plan   
 Tuesday    -     
-Wednesday  -   
+Wednesday  - (1 Hr) GitHub Wiki, Reading Documentation, Meeting Plan for Week 4
 Thursday   -    
 Friday     -   
 Saturday   -   
