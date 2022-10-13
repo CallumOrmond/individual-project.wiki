@@ -35,6 +35,7 @@ This is subject to change due to the uncertainty in timing.
 The main goals for this time would be:
 -	More algorithms 
 -	Webapp quality / polish  
+-       Mobile Version / Compatibility 
 -	Allowing users to make their own algorithms (May be difficult)
 -	Other Issues or addition may become obvious throughout development and added at a future date.
 
