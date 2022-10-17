@@ -30,6 +30,14 @@ These 3 possibilities give rise to the notions of
 When the preference lists are incomplete, the 3 notions of stability yield a slightly different result.
 Incomplete lists mean that the lists can contain less than n people where n is the number of participants in each set. This gives rise to the possibility that a person can remain unmatched even after participating the matching.
 
+# Stable Roommates Problem - **Could Add**
+
+In a given instance of the stable-roommates problem (SRP), each of 2n participants ranks the others in strict order of preference. A matching is a set of n disjoint pairs of participants. A matching M in an instance of SRP is stable if there are no two participants x and y, each of whom prefers the other to their partner in M. Such a pair is said to block M, or to be a blocking pair with respect to M.
+
+From [Here](https://en.wikipedia.org/wiki/Stable_roommates_problem)
+
+Good Video [Here](https://www.youtube.com/watch?v=5QLxAp8mRKo)
+
 
 
 
