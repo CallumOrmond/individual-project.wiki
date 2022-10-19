@@ -34,6 +34,10 @@ Incomplete lists mean that the lists can contain less than n people where n is t
 
 In a given instance of the stable-roommates problem (SRP), each of 2n participants ranks the others in strict order of preference. A matching is a set of n disjoint pairs of participants. A matching M in an instance of SRP is stable if there are no two participants x and y, each of whom prefers the other to their partner in M. Such a pair is said to block M, or to be a blocking pair with respect to M.
 
+Phase 1  
+
+
+
 From [Here](https://en.wikipedia.org/wiki/Stable_roommates_problem)
 
 Good Video [Here](https://www.youtube.com/watch?v=5QLxAp8mRKo)
