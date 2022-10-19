@@ -24,7 +24,7 @@ Monday     - (1 Hr) Looking at Codebase
 Tuesday    - (1 Hr) Meeting plan/prep    
 Wednesday  -     
 Thursday   - (30 Min) Meeting w/ Supervisor, notes   
-Friday     -   
+Friday     - (1 Hr) Reading Documentation 
 Saturday   -   
 Sunday     -   
 
@@ -33,16 +33,16 @@ Sunday     -
 Monday     - (3 Hr) GitHub Wiki, Reading Documentation, Semester 1 Plan   
 Tuesday    -     
 Wednesday  - (1 Hr) GitHub Wiki, Reading Documentation, Meeting Plan for Week 4
-Thursday   -    
+Thursday   - (30 Min) Meeting w/ Supervisor, notes  
 Friday     -   
 Saturday   -   
 Sunday     -   
 
 ## Week 5 - 17th October
 
-Monday     -     
+Monday     - (3 hr) Researching / Coding Algorithms 
 Tuesday    -     
-Wednesday  -  (3 Hr) Coding Stable Roommates Phase 1, Meeting plan 
+Wednesday  - (3 Hr) Coding Stable Roommates Phase 1, Meeting plan
 Thursday   -    
 Friday     -   
 Saturday   -   
