@@ -8,7 +8,7 @@ From [Here](https://iq.opengenus.org/variantsofstablematching/#:~:text=Stable%20
 
 ## Variations 
 
-### Indifference - **Could Add**
+### Indifference - **Added?**
 Stable marriage problem with indifference is a slight variation of the classical stable marriage problem. By indifference we mean that there is a possibility of a person having no top preference, meaning that more than one people can be ranked at the same position. This is quite plausible in our day-to-day life
 
 ### Stable marriage with ties - **Could Add**
@@ -25,10 +25,6 @@ These 3 possibilities give rise to the notions of
 - Super stablility
 - Strong stability, respectively.
 
-### Stable marriage with incomplete lists
-
-When the preference lists are incomplete, the 3 notions of stability yield a slightly different result.
-Incomplete lists mean that the lists can contain less than n people where n is the number of participants in each set. This gives rise to the possibility that a person can remain unmatched even after participating the matching.
 
 # Stable Roommates Problem - **Could Add**
 
@@ -41,6 +37,10 @@ Phase 1
 From [Here](https://en.wikipedia.org/wiki/Stable_roommates_problem)
 
 Good Video [Here](https://www.youtube.com/watch?v=5QLxAp8mRKo)
+
+## Stable Roommates Problem - With Ties - **Could Add**
+
+Same issue as in stable marriage, but with the stable roommate's problem.
 
 
 
