@@ -42,7 +42,7 @@ Sunday     -
 
 Monday     -     
 Tuesday    -     
-Wednesday  -   
+Wednesday  -  (3 Hr) Coding Stable Roommates Phase 1, Meeting plan 
 Thursday   -    
 Friday     -   
 Saturday   -   
