@@ -2,6 +2,7 @@
 
 - Show work done 
 - Question: are the algorithms for incomplete lists the same as complete list
+- Question: are there multiple different algorithms to solve the stable roommates problem 
 
 # Work Done 
 
