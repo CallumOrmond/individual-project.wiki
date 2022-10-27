@@ -24,5 +24,11 @@
 
 # Thoughts / Notes 
 
+- Progress seems good so far, Sofiat is happy I chose stable roommates.
+- Need to look at the original paper for the pseudocode I used, and cite it in the dissertation.
+- I need a way to test and make sure my algorithm works, I need this for my dissertation, look for documentation for it.
+- This coming week may have less work due to a number of other coursework being released.
+- make sure I understand the algorithm well enough to be able to explain it, can't teach it without knowing it.
+
 
 
