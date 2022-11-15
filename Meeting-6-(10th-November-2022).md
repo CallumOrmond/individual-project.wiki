@@ -10,6 +10,7 @@
 
 # Thoughts / Notes 
 
-
+- Progress is not bad, will need to make good use of my time over the Christmas break.
+- Not much to show this week.
 
 
