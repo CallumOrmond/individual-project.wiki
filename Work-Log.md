@@ -51,9 +51,9 @@ Sunday     -
 ## Week 6 - 24th October
 
 Monday     -     
-Tuesday    -     
-Wednesday  -   
-Thursday   -    
+Tuesday    - (2 Hr) Coding Stable Roommates, Finished Phase 1  
+Wednesday  - 
+Thursday   - (1 Hr) Meeting Plan, Meeting
 Friday     -   
 Saturday   -   
 Sunday     -   
@@ -61,9 +61,9 @@ Sunday     -
 ## Week 7 - 31st October
 
 Monday     -     
-Tuesday    -     
-Wednesday  -   
-Thursday   -    
+Tuesday    - (3 Hr) Coding SR Phase 2
+Wednesday  - (2 Hr) Coding Finished SR, Meeting Plan
+Thursday   - (30mins) Meeting
 Friday     -   
 Saturday   -   
 Sunday     -   
@@ -81,19 +81,19 @@ Sunday     -
 ## Week 9 - 14th November
 
 Monday     -     
-Tuesday    -     
-Wednesday  -   
-Thursday   -    
+Tuesday    - (2 Hr) Coding Webapp - SR   
+Wednesday  -  
+Thursday   - (1 Hr) Meeting Plan, Meeting 
 Friday     -   
-Saturday   -   
+Saturday   - (1 Hr) Coding Webapp - SR  
 Sunday     -   
 
 ## Week 10 - 21st November
 
 Monday     -     
-Tuesday    -     
-Wednesday  -   
-Thursday   -    
+Tuesday    - (1 Hr) Coding Webapp - SR
+Wednesday  - 
+Thursday   - (1 Hr) Meeting Plan, Meeting 
 Friday     -   
 Saturday   -   
 Sunday     -  
@@ -102,8 +102,8 @@ Sunday     -
 
 Monday     -     
 Tuesday    -     
-Wednesday  -   
-Thursday   -    
+Wednesday  - (1 Hr) Coding, Wiki, Meeting Plan
+Thursday   - (30 mins) Meeting 
 Friday     -   
 Saturday   -   
 Sunday     -
