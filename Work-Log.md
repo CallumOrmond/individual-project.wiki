@@ -68,7 +68,7 @@ Friday     -
 Saturday   -   
 Sunday     -   
 
-## Week 8 
+## Week 8 - 7th November
 
 Monday     -     
 Tuesday    -     
@@ -78,7 +78,7 @@ Friday     -
 Saturday   -   
 Sunday     -   
 
-## Week 9 
+## Week 9 - 14th November
 
 Monday     -     
 Tuesday    -     
@@ -88,7 +88,7 @@ Friday     -
 Saturday   -   
 Sunday     -   
 
-## Week 10 
+## Week 10 - 21st November
 
 Monday     -     
 Tuesday    -     
@@ -96,5 +96,25 @@ Wednesday  -
 Thursday   -    
 Friday     -   
 Saturday   -   
-Sunday     -   
+Sunday     -  
+
+## Week 11 - 28st November
+
+Monday     -     
+Tuesday    -     
+Wednesday  -   
+Thursday   -    
+Friday     -   
+Saturday   -   
+Sunday     -
+
+## Week 12 - 5th December
+
+Monday     -     
+Tuesday    -     
+Wednesday  -   
+Thursday   -    
+Friday     -   
+Saturday   -   
+Sunday     - 
 
