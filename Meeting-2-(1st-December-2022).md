@@ -4,6 +4,9 @@
 
 # Work Done 
 
+- Again this week I have not had much time to work on the project.
+- a little more added to the implementation of SR.
+
 ### Mini Decemeber Plan 
 
 ##### Dates
@@ -13,16 +16,21 @@
 ##### Plan 
 - Work on Project a couple of days after 5th
 - from 9th to ~ 21st work on project full time 
-- in this time I would like to achieve 
--- finish logical implementation of SR in webapp 
-> finish visualization of SR in webapp
-> finish the logical implementation of another matching algorithm (Maybe an existing one with ties) 
-> investigate remaking the visualization methods already there to support a different representation 
+
+***
+##### In this time:
+###### Minimum Goal 
+- finish the logical implementation of SR in the web app 
+- finish visualization of SR in the web app
+- finish the logical implementation of another matching algorithm (Maybe an existing one with ties) 
+- investigate remaking the visualization methods already there to support a different representation 
+
+###### Stretch 
+- finish visualization of the second matching problem 
+- anything else...
+
+###### Thoughts 
+if I achieve the stretch goal this would aline me with my original project plan for the end of December, if not hopefully this will be achievable in the time after the holidays before lectures start again ---> ~3rd to ~9th of Jan.
 
 # Thoughts / Notes 
-
-- makes sure to work on it lot over Christmas break 
-- progress is ok
-- make sure not to let my progress be overshadowed but all the work done on the app so far (things I didn't work on)
-- prepare a mini December plan refresh for the next meeting  
 
