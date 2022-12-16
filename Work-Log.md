@@ -112,9 +112,20 @@ Sunday     -
 
 Monday     -     
 Tuesday    -     
-Wednesday  -   
+Wednesday  - (2 Hr) Coding
 Thursday   -    
-Friday     -   
+Friday     -  
 Saturday   -   
 Sunday     - 
+
+## Week 13 - 12th December
+
+Monday     -     
+Tuesday    -     
+Wednesday  - (2 Hr) Coding, Finished SR
+Thursday   - (2 Hr) Coding, Research 
+Friday     - (2 Hr) December Progress Report 
+Saturday   -   
+Sunday     - 
+
 
