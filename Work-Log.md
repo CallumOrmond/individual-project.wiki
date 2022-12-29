@@ -128,12 +128,22 @@ Friday     - (2 Hr) December Progress Report
 Saturday   -   
 Sunday     - 
 
-## Week 13 - 19th December
+## Week 14 - 19th December
 
 Monday     -     
 Tuesday    -     
 Wednesday  - (2 Hr) Coding, SR Viz
 Thursday   - (2 Hr) Coding, SR Viz
+Friday     - 
+Saturday   -   
+Sunday     - 
+
+## Week 15 - 26th December
+
+Monday     -     
+Tuesday    -     
+Wednesday  - (2 Hr) Coding, SR Viz
+Thursday   - (2 Hr) Coding, New Alg - HR 
 Friday     - 
 Saturday   -   
 Sunday     - 
