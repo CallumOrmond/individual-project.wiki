@@ -1,6 +1,7 @@
 # Meeting Plan 
 
 - discuss progress  
+- is it a software project or research project 
 
 # Work Done 
 
