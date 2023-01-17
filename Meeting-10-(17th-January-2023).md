@@ -27,5 +27,10 @@
 more or less completed everything in the December plan, there are some minor issues remaining for SR and HR, however, the main part is done.
 This semester I have way more time and will be able to make more progress and work on the dissertation.
 
+# Goals This Week 
+
+- Tests for SR 
+- Complete / Tests on HR - hospital orientated 
+
 # Thoughts / Notes 
 
