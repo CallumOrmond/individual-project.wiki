@@ -32,5 +32,12 @@ This semester I have way more time and will be able to make more progress and wo
 - Tests for SR 
 - Complete / Tests on HR - hospital orientated 
 
-# Thoughts / Notes 
+# Thoughts / Notes
+
+Progress is good, need to begin dissertation.
+Points about marking:
+- Evaluation 
+- Testing 
+- New Features 
+ 
 
