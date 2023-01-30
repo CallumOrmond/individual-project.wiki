@@ -148,4 +148,19 @@ Friday     -
 Saturday   -   
 Sunday     - 
 
+Jan 3rd - (4hr) - Coding, Logic + Viz of HR/H
+Jan 6th - (6hr) - Coding, HR/H 
+Jan 7th - (2hr) - Coding, HR/H + help text
+
+Jan 17th - (3hr) - dissertation 
+
+Jan 19th - (2hr) - Coding, HR/H viz fixes, tests
+Jan 23rd - (5hr) - Coding, Test + SR Viz
+
+Jan 24th - (3hr) - Coding, SR Fixes
+
+Jan 30th - (7hr) - Coding, SR Viz, small issues 
+
+
+
 
