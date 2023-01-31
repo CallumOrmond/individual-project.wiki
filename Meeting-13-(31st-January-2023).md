@@ -30,6 +30,11 @@ Work on dissertation
 
 # Thoughts / Notes
 
-This weeks progress was okay, some small issues took much longer than expected.
+This week's progress was okay, some small issues took much longer than expected.
+
+Need to think about the deployment 
+Comprahensive testing:
+- large numbers of agents 
+- large number of tests 
 
 
