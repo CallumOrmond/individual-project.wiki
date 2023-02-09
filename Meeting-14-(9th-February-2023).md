@@ -33,6 +33,14 @@ Finish new preference input
 
 # Thoughts / Notes
 
+good progress this week 
+don't want to get behind on dissertation so need to start this week
+
+things to talk about in dis:
+- new preference input 
+- documentation 
+- comments in code - find reference for this etc.
+
 
 
 
