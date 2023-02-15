@@ -2,8 +2,8 @@
 
 - discuss progress  
 - How to go about repeated sections in the dissertation such as :
--- Stable Mariage explanation 
--- Design - Angular, All existing parts, Controls, 
+- Stable Mariage explanation 
+- Design - Angular, All existing parts, Controls, 
 - Evaluation - should this be performed and focused on just my changes? 
 
 
