@@ -5,6 +5,7 @@
 - Stable Mariage explanation 
 - Design - Angular, All existing parts, Controls, 
 - Evaluation - should this be performed and focused on just my changes? 
+- Latex Algorithms - documentclass 
 
 
 # Work Done 
