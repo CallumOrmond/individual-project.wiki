@@ -56,7 +56,9 @@ refection on results
 
 # Thoughts / Notes
 
-
+- For repeated sections, give a brief intro so the reader knows the context to how I have added features etc. Then for design aspects look at it from the point of view of a review of the methods and technologies used, are they relevant? Was it done well? where there changes needed?
+- no solution for the issue with algorithms in latex
+- get evaluation on parts I have done, plans sounds good 
 
 
 
