@@ -37,6 +37,12 @@
 
 # Thoughts / Notes
 
+- Need to push evaluation 
+- SPA may be more complicated than it looks, but it would strengthen project 
+- evaluation might take longer than expected to get enough people  
+- Eval use references for a number of people to get significant results etc. 
+- 
+
 
 
 
