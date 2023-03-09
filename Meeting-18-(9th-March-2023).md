@@ -28,12 +28,12 @@ Coding finished
 - final fixes ad checks 
 
 
-
 # Goals This Week 
 
 - Finish testing 
 - spend some time on other coursework 
 - look over the whole dissertation 
+- GitHub Wiki
 
 # Goals Next Week - Final Week
 
