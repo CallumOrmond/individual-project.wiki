@@ -1,4 +1,15 @@
+# Overview
+
+This page contains some information on each of the important files in the project as well as about the algorithms that were added as a part of it. For more information on the inner workings of the site see Laim's [Wiki](https://github.com/liamlau/individual-project/wiki). Each section is labelled below:
+
+- [Application Structure](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Developer-Guide)
+- [How to Add New Algorithms](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Add-New-Algorithm)
+- [Algorithm Implementation](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Algorithm-Implementation)
+- [Algorithm Retrieval Service](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Algorithm-Retrieval)
+- [Execution Service](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Execution-Service)
+- [Playback Service](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Playback-Service)
 ## Guide
+- [Canvas Service](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Canvas-Service)
 
 Information on how each new feature was added is discussed at length in section 5 of the [Dissertation](https://github.com/CallumOrmond/individual-project/wiki/Dissertation)
 
