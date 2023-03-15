@@ -34,7 +34,7 @@ The project is built using angular, if you are not familiar with this framework 
 
 `canvas.service.ts` Within this file all the `redrawCanvas` function is defined. This function is used to redraw the canvas on each step of the visualization. It also contains all the functions that draw each part of the animation, from the agent circles to the preference lists. More information on this file can be found [here](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Canvas-Service)
 
-This file was added to support the drawing of the new algorithms. Functions were added to draw the agents within the SR animation and draw the brackets to show what projects are run by what lecturer in SPA.
+This file was expanded upon, to support the drawing of the new algorithms. Functions were added to draw the agents within the SR animation and draw the brackets to show what projects are run by what lecturer in SPA.
 
 
 ### Matching Algorithm Files
