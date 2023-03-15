@@ -22,7 +22,7 @@ direction of a proposal.
 
 ### Student Project Allocation
 
-Information about Student Project Allocation can be found [here](), also more information on the design along with wireframes can be found in section 4 of the dissertation [here](https://github.com/CallumOrmond/individual-project/wiki/Dissertation).
+Information about Student Project Allocation can be found [here](https://github.com/CallumOrmond/individual-project/wiki/The-Student-Project-Allocation-Problem), also more information on the design along with wireframes can be found in section 4 of the dissertation [here](https://github.com/CallumOrmond/individual-project/wiki/Dissertation).
 
 For the visualization of SPA, the existing 2 group matching that was used with the previous algorithms (SM) could be extended to include a visualization of the 3rd group and the connection between projects and lecturers.
 
