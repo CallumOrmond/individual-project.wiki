@@ -15,6 +15,10 @@
 [The Student Project Allocation Problem](https://github.com/CallumOrmond/individual-project/wiki/The-Student-Project-Allocation-Problem)  
 [Hospital Residents Problem](https://github.com/CallumOrmond/individual-project/wiki/Hospital-Residents-Problem)  
 
+# Documentation
+
+[Developer Guide](https://github.com/CallumOrmond/individual-project/wiki/Developer-Guide)
+
 # Development 
 
 [Development Plan](https://github.com/CallumOrmond/individual-project/wiki/Development-Plan)  
