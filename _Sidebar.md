@@ -15,8 +15,7 @@
 [Meeting 2](https://github.com/CallumOrmond/individual-project/wiki/Meeting-2-(13th-October-2022))   
 [Meeting 3](https://github.com/CallumOrmond/individual-project/wiki/Meeting-3-(20th-October-2022))   
 [Meeting 4](https://github.com/CallumOrmond/individual-project/wiki/Meeting-4-(27th-October-2022)) 
-[Meeting 5](https://github.com/CallumOrmond/individual-project/wiki/Meeting-5-(3rd-November-2022))  
-
+[Meeting 5](https://github.com/CallumOrmond/individual-project/wiki/Meeting-5-(3rd-November-2022))   
 [Meeting 6](https://github.com/CallumOrmond/individual-project/wiki/Meeting-6-(10th-November-2022))  
 [Meeting 7](https://github.com/CallumOrmond/individual-project/wiki/Meeting-7-(17th-November-2022))  
 [Meeting 8](https://github.com/CallumOrmond/individual-project/wiki/Meeting-8-(24th-November-2022))  
@@ -30,7 +29,6 @@
 [Meeting 13](https://github.com/CallumOrmond/individual-project/wiki/Meeting-13-(31st-January-2023))  
 [Meeting 14](https://github.com/CallumOrmond/individual-project/wiki/Meeting-14-(9th-February-2023))  
 [Meeting 15](https://github.com/CallumOrmond/individual-project/wiki/Meeting-15-(16th-February-2023))  
-
 [Meeting 16](https://github.com/CallumOrmond/individual-project/wiki/Meeting-16-(23rd-February-2023))  
 [Meeting 17](https://github.com/CallumOrmond/individual-project/wiki/Meeting-17-(2nd-March-2023))  
 [Meeting 18](https://github.com/CallumOrmond/individual-project/wiki/Meeting-18-(9th-March-2023))  
