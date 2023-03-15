@@ -24,3 +24,8 @@ If the hospital is now at capacity, then s is set to the least preferred residen
 This takes a resident and a hospital, then it removes the resident from the hospital's Preference Ranking, and the hospital from the resident's Preference Ranking
 
 In this version, it is biased towards the residents and is known as resident-orientated, and the produced matching is known as the resident-optimal matching, this version is shown in code. The hospital-oriented version has a page of its own.
+
+More information on this problem can be found here:
+- [Wikipedia](https://en.wikipedia.org/wiki/National_Resident_Matching_Program)
+- [Ptyhon Matching Libaray](https://matching.readthedocs.io/en/latest/discussion/hospital_resident/)
+- [D. Manlove's Paper on HR](http://eprints.gla.ac.uk/115765/1/115765.pdf)
