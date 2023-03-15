@@ -1,3 +1,9 @@
+The Hospital Residents' Problem (Hospital-Orientated) is discussed at length in section 2 of the dissertation which can be found [here](https://github.com/CallumOrmond/individual-project/wiki/Dissertation). This provides an overview of the problem.
+
+Also, the resident-oriented version was previously implemented and information on this can be found [here](https://github.com/liamlau/individual-project/wiki/Design-%7C-Hospital-Residents-Problem)
+
+Each phase contains its own pseudocode.
+
 
 ### Set-Up
 The goal of the algorithm is to match residents to hospitals, where each agent has an ordered preference of the agents within the other group. This is done with the HR Extended Gale-Shapley Algorithm, where a stable matching is guaranteed.
