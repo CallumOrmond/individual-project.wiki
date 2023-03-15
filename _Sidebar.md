@@ -3,7 +3,11 @@
 [Project Information](https://github.com/CallumOrmond/individual-project/wiki/Project-Information)  
 [How to Run](https://github.com/CallumOrmond/individual-project/wiki/How-to-Run)  
 [Dissertation](https://github.com/CallumOrmond/individual-project/wiki/Dissertation)  
-[Presentation](https://github.com/CallumOrmond/individual-project/wiki/Presentation)
+[Presentation](https://github.com/CallumOrmond/individual-project/wiki/Presentation)  
+
+# Design/Background  
+
+[Design](https://github.com/CallumOrmond/individual-project/wiki/Design)  
 
 # Development 
 
