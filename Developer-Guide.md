@@ -17,4 +17,12 @@ The project is built using angular, if you are not familiar with this framework 
 
 `algorithm-retrieval.service.ts` Within this file all the static information on each algorithm is stored in a map <AlgorithmID, Algorithm>, where an algorithm is an object from the [Algorithm Interface](https://github.com/CallumOrmond/individual-project/blob/master/src/app/Algorithm.ts). This included names, help text, and code. More information on this can be found [here](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Algorithm-Retrieval).
 
-`MatchingAlgorithm` This file is a Superclass for all matching algorithm implementations. It contains lots of helper functions and variable declarations. It contains the main run() function that is called by the visualization service, which changes the functionality depending on the current matching algorithm. It also defined how each group of agents should be structured in the form of a map. more information can be found [here](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Matching-Algorithm-Implementations-%7C-Matching-Algorithm-ts).
+`MatchingAlgorithm` This file is a Superclass for all matching algorithm implementations. It contains lots of helper functions and variable declarations. It contains the main run() function that is called by the visualization service, which changes the functionality depending on the current matching algorithm. It also defines how each group of agents should be structured in the form of a map. more information can be found [here](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Matching-Algorithm-Implementations-%7C-Matching-Algorithm-ts).
+
+
+
+### Important Files Changed 
+
+`canvas.service.ts` Within this file all the `redrawCanvas` function is defined. This function is used to redraw the canvas on each step of the visualization. It also contains all the functions that draw each part of the animation, from the agent circles to the preference lists. More information on this file can be found [here](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Canvas-Service)
+
+This file was added to support the drawing of the new algorithms. Functions were added to draw the agents within the SR animation and draw the brackets to show what projects are run by what lecturer in SPA.
