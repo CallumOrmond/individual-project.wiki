@@ -7,7 +7,7 @@ The design of the initial site was used as a basis for its extension, as new fea
 
 ### Stable Roommates
 
-Information about Stable Roommates can be found [here](), also more information on the design along with wireframes can be found in section 4 of the dissertation [here](https://github.com/CallumOrmond/individual-project/wiki/Dissertation).
+Information about Stable Roommates can be found [here](https://github.com/CallumOrmond/individual-project/wiki/The-Stable-Roommates-Problem), also more information on the design along with wireframes can be found in section 4 of the dissertation [here](https://github.com/CallumOrmond/individual-project/wiki/Dissertation).
 
 The current animation implementation only supported the animation of 2 group-based matching
 algorithms, so a new version was devised to support the addition of 1 group stable matching in
