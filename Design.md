@@ -7,7 +7,7 @@ The design of the initial site was used as a basis for its extension, as new fea
 
 ### Stable Roommates
 
-Information about Stable Roommates can be found [here](), also more information on the design can be found in section 4 of the dissertation [here](https://github.com/CallumOrmond/individual-project/wiki/Dissertation).
+Information about Stable Roommates can be found [here](), also more information on the design along with wireframes can be found in section 4 of the dissertation [here](https://github.com/CallumOrmond/individual-project/wiki/Dissertation).
 
 The current animation implementation only supported the animation of 2 group-based matching
 algorithms, so a new version was devised to support the addition of 1 group stable matching in
@@ -20,3 +20,10 @@ Since the proposals were not symmetric a method was needed to show the direction
 proposals within the group. Thus existing lines were changed to have arrows indicating the
 direction of a proposal.  
 
+### Student Project Allocation
+
+Information about Student Project Allocation can be found [here](), also more information on the design along with wireframes can be found in section 4 of the dissertation [here](https://github.com/CallumOrmond/individual-project/wiki/Dissertation).
+
+For the visualization of SPA, the existing 2 group matching that was used with the previous algorithms (SM) could be extended to include a visualization of the 3rd group and the connection between projects and lecturers.
+
+This was added with a large bracket to show what projects are run by what lecturer, it also included all the information for the lecturers, their ranking and capacity.
