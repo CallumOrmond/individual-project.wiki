@@ -18,12 +18,14 @@
 # Documentation
 
 [Developer Guide](https://github.com/CallumOrmond/individual-project/wiki/Developer-Guide)
+[Continuous Integration](https://github.com/CallumOrmond/individual-project/wiki/Continuous-Integration)
+[Testing](https://github.com/CallumOrmond/individual-project/wiki/Testing)
 
 # Development 
 
 [Development Plan](https://github.com/CallumOrmond/individual-project/wiki/Development-Plan)  
 [Possible Algorithms](https://github.com/CallumOrmond/individual-project/wiki/List-of-Possible-Matching-Algorithms)  
-[Testing](https://github.com/CallumOrmond/individual-project/wiki/Testing)
+
 
 
 # Project Development Proof 
