@@ -1,0 +1,1 @@
+For marking and proof of work a time log was required to be taken, this involved noting all the hours involved in the development with data and description. For this project the time-log can be found here: [](https://github.com/CallumOrmond/individual-project/blob/master/timelog.md
