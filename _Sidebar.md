@@ -13,7 +13,7 @@
  
 [The Stable Roommates Problem](https://github.com/CallumOrmond/individual-project/wiki/The-Stable-Roommates-Problem)  
 [The Student Project Allocation Problem](https://github.com/CallumOrmond/individual-project/wiki/The-Student-Project-Allocation-Problem)  
-[Hospital Residents Problem](https://github.com/CallumOrmond/individual-project/wiki/Hospital-Residents-Problem)  
+[Hospital Residents Problem](https://github.com/CallumOrmond/individual-project/wiki/Hospital-Residents-Problem-(Hospital-Orientated))  
 
 # Documentation
 
