@@ -2,13 +2,13 @@
 [Home](https://github.com/CallumOrmond/individual-project/wiki)  
 [Project Information](https://github.com/CallumOrmond/individual-project/wiki/Project-Information)  
 [How to Run](https://github.com/CallumOrmond/individual-project/wiki/How-to-Run)  
-[Dissertation](https://github.com/CallumOrmond/individual-project/wiki/Dissertation)
+[Dissertation](https://github.com/CallumOrmond/individual-project/wiki/Dissertation)  
 [Presentation](https://github.com/CallumOrmond/individual-project/wiki/Presentation)
 
 # Development 
 
 [Development Plan](https://github.com/CallumOrmond/individual-project/wiki/Development-Plan)  
-[Possible Algorithms](https://github.com/CallumOrmond/individual-project/wiki/List-of-Possible-Matching-Algorithms)
+[Possible Algorithms](https://github.com/CallumOrmond/individual-project/wiki/List-of-Possible-Matching-Algorithms)  
 
 
 # Project Development Proof 
