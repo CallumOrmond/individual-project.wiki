@@ -18,3 +18,7 @@ These were run through GitHub actions which would run the tests each time new ad
 ### Correctness Testing 
 
 This was done using Karma and is implemented within angular. These tests can be run using `ng test`. These tests covered testing that the matching algorithms produced stable matching, this was done by searching for blocking pairs, and if none were found then the matching was stable.
+
+### Manual Testing
+
+Consistent manual testing also took place, checking that the outcome of matchings looked correct and that there were no visual or logic errors 
