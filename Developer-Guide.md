@@ -31,6 +31,11 @@ This file was added to support the drawing of the new algorithms. Functions were
 
 `StableRoomMates.ts` This is the abstract class for the SR problem, it extends the `MatchingAlgorithm` superclass. It also overrides 2 functions from the superclass, these methods are used to generate preferences and populate preferences since the default versions are for 2-group matching problems.
 
-`smp-room-irv.service.ts`  This file contains the implementation for the algorithm to solve SR within the 
+`smp-room-irv.service.ts` This file contains the implementation of the algorithm to solve SR within the `match` function. It also contains the override generateAgents function which instantiates all the agents for the problem.
 
+##### Student Project Allocation
+
+`StudentProjectAllocation.ts` This is the abstract class for the SPA problem, it extends the `MatchingAlgorithm` superclass. It also overrides 2 functions from the superclass, these methods are used to generate preferences and populate preferences since there is the added 3rd group within this problem.
+
+`spa-student-egs.service.ts` This file contains the implementation of the algorithm to solve SPA within the `match` function. It also contains the override generateAgents function which instantiates all the agents for the problem.
 
