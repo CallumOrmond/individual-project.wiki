@@ -24,4 +24,4 @@ During development, many features were added to the existing product, these incl
 - New Preference input system
 - New Sidebars on each page providing a detailed explanation of each algorithm and problem
 
-The existing features can be read about [here](https://github.com/liamlau/individual-project/wiki)
+The existing features can be read about [here](https://github.com/liamlau/individual-project/wiki), made by the previous developer.
