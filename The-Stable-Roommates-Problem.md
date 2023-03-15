@@ -15,12 +15,12 @@ To produce a stable matching, the algorithm works using the code to the left, wh
 - **Current Matching**- this is the agent that they are proposing to.  
 
 #### Phase 1
-Phase 1 is lines 1 - 10 in the code to the left. This phase is a version of Extended Gale-Shapley for 1 group. A free agent p is provisionally assigned to the highest ranked person on their preference list b, if someone else was assigned to b then remove this assignment. Then the Delete Function is called on b and each person less preferred than p on their preference list.
+This phase is a version of Extended Gale-Shapley for 1 group. A free agent p is provisionally assigned to the highest ranked person on their preference list b, if someone else was assigned to b then remove this assignment. Then the Delete Function is called on b and each person is less preferred than p on their preference list.
 
 ![349HDZT](https://user-images.githubusercontent.com/77451734/225331098-23830b7b-8f33-42ea-a4cb-4899e97525f9.png)
 
 #### Phase 2
-Phase 2 is lines 11 - 19. This phase rotations are removed. while some preference rankings have more than one ranking remaining, find a rotation in the preference rankings, and call the delete function on the pairs within the rotation. If at any point a preference list is empty, then there is no stable matching. If each ranking only has 1 agent remaining this is the stable matching.
+In this phase, rotations are removed. while some preference rankings have more than one ranking remaining, find a rotation in the preference rankings, and call the delete function on the pairs within the rotation. If at any point a preference list is empty, then there is no stable matching. If each ranking only has 1 agent remaining this is the stable matching.
 
 ![349HDZT](https://user-images.githubusercontent.com/77451734/225331130-a5ad7816-40dd-4c82-95a3-146b2fea334a.png)
 
