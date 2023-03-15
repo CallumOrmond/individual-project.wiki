@@ -5,3 +5,12 @@ Matching algorithms within computing science are widely used and have real pract
 or using them. For this project, a matching visualization tool was extended to add features to
 allow users to learn how different widely used matching algorithms work. With a focus on the
 tool being easy to use and teaching beginners in this area.
+
+## Project Proposal
+
+The project was proposed by Dr. Sofiat Olaosebikan, a lecturer and researcher at the University of
+Glasgow. The proposal was to build on an existing level 4 project for visualizing stable matching
+problems through animation to aid learning and teaching. The development was done alongside
+weekly meetings in an agile format, with weekly progress discussed and plans for the coming
+week were put in place. Several resources were provided such as related existing websites and
+publications on the problems to give a better understanding.
