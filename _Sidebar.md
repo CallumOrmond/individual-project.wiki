@@ -18,6 +18,7 @@
 [December Status Report](https://github.com/CallumOrmond/individual-project/wiki/December-Status-Report)
 [Dissertation](https://github.com/CallumOrmond/individual-project/wiki/Dissertation)
 [Presentation](https://github.com/CallumOrmond/individual-project/wiki/Presentation)
+[Time Log](https://github.com/CallumOrmond/individual-project/wiki/Time-Log)
 
 ## Meetings 
 
