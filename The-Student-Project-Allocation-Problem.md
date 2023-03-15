@@ -46,3 +46,7 @@ This then goes back to the start and is repeated until all students have a match
 This takes a student and a project, then it removes the project from the student's Preference Ranking. Since projects don't have a preference ranking then the opposite operation is not required.
 
 In this version, it is biased towards the students and is known as student-orientated, and the produced matching is known as the student-optimal matching, this version is shown in the code. There also exists a lecturer-oriented version.
+
+More information about the problem can be found here:
+- [Wiki]()- [Puthon Matching Libaray](https://matching.readthedocs.io/en/latest/discussion/student_allocation/)
+- [Irving, Manlove's Paper on SPA](https://www.cs.cmu.edu/~dabraham/papers/aim04.pdf)
