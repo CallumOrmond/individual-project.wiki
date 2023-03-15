@@ -30,7 +30,7 @@ This was added with a large bracket to show what projects are run by what lectur
 
 ### Hospital-Residents (Hostpiral-Orientated)
 
-Information about Hospital-Residents can be found [here](), also more information on the design along with wireframes can be found in section 4 of the dissertation [here](https://github.com/CallumOrmond/individual-project/wiki/Dissertation).
+Information about Hospital-Residents can be found [here](https://github.com/CallumOrmond/individual-project/wiki/Hospital-Residents-Problem-(Hospital-Orientated)), also more information on the design along with wireframes can be found in section 4 of the dissertation [here](https://github.com/CallumOrmond/individual-project/wiki/Dissertation).
 
 The addition of HR/H required no additional features for supporting visualization. The previous code used for HR/R could be used.
 
