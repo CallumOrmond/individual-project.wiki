@@ -46,7 +46,9 @@ Finish dissertation
 
 # Thoughts / Notes
 
-
+- Goals seem reasonable
+- Agreed to hand in dissertation on Sunday to be looked over.
+- Everything looks good
 
 
 
