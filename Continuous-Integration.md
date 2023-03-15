@@ -1,0 +1,3 @@
+Throughout development, continuous integration was done. This was done using GitHub Actions, were an instruction set was laid out in the file [`node.js.yml`](https://github.com/CallumOrmond/individual-project/blob/master/.github/workflows/node.js.yml). This indicates how to run the e2e tests and the correctness tests.
+
+These tests were run each time new additions were pushed to the repo. The [actions page](https://github.com/CallumOrmond/individual-project/actions) contains all the past tests and their state. It shows that all tests currently pass.
