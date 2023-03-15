@@ -14,3 +14,14 @@ problems through animation to aid learning and teaching. The development was don
 weekly meetings in an agile format, with weekly progress discussed and plans for the coming
 week were put in place. Several resources were provided such as related existing websites and
 publications on the problems to give a better understanding.
+
+## Brief Result of Project
+
+During development, many features were added to the existing product, these included:
+- The Stable Roommates Problem visualisation 
+- The Student Project Allocation visualization 
+- The Hospital Residents (Hospital-Orientation) visualization
+- New Preference input system
+- New Sidebars on each page providing a detailed explanation of each algorithm and problem
+
+The existing features can be read about [here](https://github.com/liamlau/individual-project/wiki)
