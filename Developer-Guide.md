@@ -8,8 +8,9 @@ This page contains some information on each of the important files in the projec
 - [Algorithm Retrieval Service](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Algorithm-Retrieval)
 - [Execution Service](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Execution-Service)
 - [Playback Service](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Playback-Service)
-## Guide
 - [Canvas Service](https://github.com/liamlau/individual-project/wiki/Documentation-%7C-Important-Concepts-%7C-Canvas-Service)
+
+## Guide
 
 Information on how each new feature was added is discussed at length in section 5 of the [Dissertation](https://github.com/CallumOrmond/individual-project/wiki/Dissertation)
 
