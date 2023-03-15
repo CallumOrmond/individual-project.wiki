@@ -2,7 +2,8 @@
 [Home](https://github.com/CallumOrmond/individual-project/wiki)  
 [Project Information](https://github.com/CallumOrmond/individual-project/wiki/Project-Information)  
 [How to Run](https://github.com/CallumOrmond/individual-project/wiki/How-to-Run)  
-
+[Dissertation](https://github.com/CallumOrmond/individual-project/wiki/Dissertation)
+[Presentation](https://github.com/CallumOrmond/individual-project/wiki/Presentation)
 
 # Development 
 
@@ -15,7 +16,8 @@
 ## December Status Report
 
 [December Status Report](https://github.com/CallumOrmond/individual-project/wiki/December-Status-Report)
-
+[Dissertation](https://github.com/CallumOrmond/individual-project/wiki/Dissertation)
+[Presentation](https://github.com/CallumOrmond/individual-project/wiki/Presentation)
 
 ## Meetings 
 
