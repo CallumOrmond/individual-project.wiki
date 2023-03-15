@@ -1,6 +1,8 @@
 # General 
 [Home](https://github.com/CallumOrmond/individual-project/wiki)  
-[Project Information](https://github.com/CallumOrmond/individual-project/wiki/Project-Information)
+[Project Information](https://github.com/CallumOrmond/individual-project/wiki/Project-Information)  
+[How to Run](https://github.com/CallumOrmond/individual-project/wiki/How-to-Run)  
+
 
 # Development 
 
