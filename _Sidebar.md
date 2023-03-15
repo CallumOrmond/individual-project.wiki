@@ -10,7 +10,6 @@
 # Meetings 
 
 ### Semester 1 
-
 [Meeting 1](https://github.com/CallumOrmond/individual-project/wiki/Meeting-1-(6th-October-2022))    
 [Meeting 2](https://github.com/CallumOrmond/individual-project/wiki/Meeting-2-(13th-October-2022))   
 [Meeting 3](https://github.com/CallumOrmond/individual-project/wiki/Meeting-3-(20th-October-2022))   
@@ -22,7 +21,6 @@
 [Meeting 9](https://github.com/CallumOrmond/individual-project/wiki/Meeting-9-(1st-December-2022))  
 [Meeting 10](https://github.com/CallumOrmond/individual-project/wiki/Meeting-10-(6th-December-2022))  
  
-
 ### Semester 2
 [Meeting 11](https://github.com/CallumOrmond/individual-project/wiki/Meeting-11-(17th-January-2023))  
 [Meeting 12](https://github.com/CallumOrmond/individual-project/wiki/Meeting-12-(24th-January-2023))  
