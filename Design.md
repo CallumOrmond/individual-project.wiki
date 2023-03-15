@@ -27,3 +27,10 @@ Information about Student Project Allocation can be found [here](), also more in
 For the visualization of SPA, the existing 2 group matching that was used with the previous algorithms (SM) could be extended to include a visualization of the 3rd group and the connection between projects and lecturers.
 
 This was added with a large bracket to show what projects are run by what lecturer, it also included all the information for the lecturers, their ranking and capacity.
+
+### Hospital-Residents (Hostpiral-Orientated)
+
+Information about Hospital-Residents can be found [here](), also more information on the design along with wireframes can be found in section 4 of the dissertation [here](https://github.com/CallumOrmond/individual-project/wiki/Dissertation).
+
+The addition of HR/H required no additional features for supporting visualization. The previous code used for HR/R could be used.
+
