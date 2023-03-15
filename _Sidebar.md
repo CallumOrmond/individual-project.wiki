@@ -1,5 +1,5 @@
 # General 
-[Home](https://github.com/CallumOrmond/individual-project/wiki)
+[Home](https://github.com/CallumOrmond/individual-project/wiki)  
 [Project Information](https://github.com/CallumOrmond/individual-project/wiki/Project-Information)
 
 # Development 
