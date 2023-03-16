@@ -18,7 +18,7 @@
 # Documentation
 
 [Developer Guide](https://github.com/CallumOrmond/individual-project/wiki/Developer-Guide)  
-[User Input System](https://github.com/CallumOrmond/individual-project/wiki/User-Input-System)
+[User Input System](https://github.com/CallumOrmond/individual-project/wiki/User-Input-System)  
 [Continuous Integration](https://github.com/CallumOrmond/individual-project/wiki/Continuous-Integration)  
 [Testing](https://github.com/CallumOrmond/individual-project/wiki/Testing)  
   
