@@ -2,6 +2,7 @@
 [Home](https://github.com/CallumOrmond/individual-project/wiki)  
 [Project Information](https://github.com/CallumOrmond/individual-project/wiki/Project-Information)  
 [How to Run](https://github.com/CallumOrmond/individual-project/wiki/How-to-Run)  
+[User Guide](https://github.com/CallumOrmond/individual-project/wiki/User-Guide)  
 [Dissertation](https://github.com/CallumOrmond/individual-project/wiki/Dissertation)  
 [Presentation](https://github.com/CallumOrmond/individual-project/wiki/Presentation)  
 
