@@ -8,4 +8,4 @@ This page contains a user guide for the site, it is taken from the "User Guide" 
 ![Page 6](https://user-images.githubusercontent.com/77451734/225904409-7157ffcc-9ca9-4b27-8da8-abdac1d9f526.png)
 ![Page 7](https://user-images.githubusercontent.com/77451734/225904418-e45f8796-39cb-4563-9a45-e25fcbaf8792.png)
 ![Page 8](https://user-images.githubusercontent.com/77451734/225904424-75ccae51-3e22-4de4-9876-d7017f18529b.png)
-![Page 9](https://user-images.githubusercontent.com/77451734/225904446-b5fb8d33-c29e-4514-92fa-f3045783f7d1.png)
+
