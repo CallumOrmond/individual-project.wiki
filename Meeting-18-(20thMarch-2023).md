@@ -1,6 +1,6 @@
 # Meeting Plan 
 
-- discuss progress  
+- discuss dissertaion
 - Should I add any changes to the survey feedback?
 - Should I add a full manual testing suite 
 
