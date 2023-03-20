@@ -17,18 +17,12 @@
 
 - Finished Test
 - Done a comprehensive look over
-- Done Wiki (fairly sparse)
+- Done Wiki 
+- User Guide
 
-# Goals This Week 
+# Goals This Week - Final Week
 
-- Finish testing 
-- spend some time on other coursework 
-- look over the whole dissertation 
-- GitHub Wiki
-
-# Goals Next Week - Final Week
-
-Finish dissertation 
+Finish dissertation - Due 24th 5:30pm
 
 - review dissertation and feedback
 - Evaluation and Summary (2 days)
@@ -38,7 +32,7 @@ Finish dissertation
 # Thoughts / Notes
 
 Questions answers:
-- The dissertaion should be self contained
+- The dissertation should be self-contained
 
 
 
