@@ -1,10 +1,8 @@
 # Meeting Plan 
 
 - discuss progress  
-- Survey Feedback - change  SR radius, would I have to update all images 
-- In the marking scheme it mentions you should give ideas for future development, I have this on the site and have indicated this, is that enough?
+- Should I add any changes to the survey feedback?
 - Should I add a full manual testing suite 
-- Should I add a detailed user guide, if so in GitHub or in the dissertation or both?
 
 # Work Done 
 
@@ -39,7 +37,8 @@ Finish dissertation
 
 # Thoughts / Notes
 
-
+Questions answers:
+- The dissertaion should be self contained
 
 
 
